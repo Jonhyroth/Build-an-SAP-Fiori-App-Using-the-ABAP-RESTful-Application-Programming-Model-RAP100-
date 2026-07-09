@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_RAP100_ATRAVTOR'
+@MappingRole: true
+define role ZC_RAP100_ATRAVTOR {
+  grant select on ZC_RAP100_ATRAVTOR
+  where INHERITING CONDITIONS FROM ENTITY ZR_RAP100_ATRAVTOR REPLACING { ROOT WITH _BaseEntity };
+}

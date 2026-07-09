@@ -1,0 +1,4 @@
+@EndUserText.label: 'service definition V2'
+define service ZUI_RAP100_VE {
+  expose ZC_RAP100_ATRAVTOR;
+}
